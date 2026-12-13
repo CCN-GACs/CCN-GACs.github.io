@@ -50,3 +50,7 @@
 .gac-detail .detail-main{min-width:0}.gac-detail .detail-side{align-self:stretch}.gac-detail .detail-section{padding:28px 0}.gac-detail .detail-team h2{margin:0 0 18px}.gac-detail .detail-team .fixed-team-image{width:100%;height:auto;display:block}.gac-detail .detail-side h3:not(:first-child){margin-top:30px}.gac-detail .detail-section:last-child{padding-bottom:0}
 
 .gac-detail .detail-section.detail-description{border-top:0;padding-top:0}
+
+.academic-reference { padding-left: 1.5em; text-indent: -1.5em; margin: 0 0 1.15em; line-height: 1.65; }
+.academic-reference a { color: var(--blue, #164B80); }
+.academic-reference a:hover { text-decoration: underline; }
