@@ -24,3 +24,9 @@ No build system is required. This can be deployed directly to GitHub Pages, Netl
 ## Editorial approach
 
 The original site is chronological and administrative. This version makes the scientific question the primary unit, while preserving an Archive view by year. External recording and official-source links point back to the original GAC resources.
+
+Step 13: restored homepage statistics and added 24 px masonry spacing. Original detail team layouts unchanged.
+
+Step 14: Removed grey descriptive excerpts from all debate tiles; detail pages unchanged.
+
+Step 15: Standardized Nicholas Baker spelling in data, headshot filename and landing-page composite.
