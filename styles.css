@@ -45,3 +45,6 @@
 .fixed-team-image{height:auto}
 
 .topic-chip{cursor:pointer;font-family:inherit}.topic-chip.active,.topic-chip[aria-pressed="true"]{background:#164B80;color:white;border-color:#164B80}.topic-chip:focus-visible{outline:2px solid #164B80;outline-offset:3px}
+
+/* Continuous GAC detail columns. */
+.gac-detail .detail-main{min-width:0}.gac-detail .detail-side{align-self:stretch}.gac-detail .detail-section{padding:28px 0}.gac-detail .detail-team h2{margin:0 0 18px}.gac-detail .detail-team .fixed-team-image{width:100%;height:auto;display:block}.gac-detail .detail-side h3:not(:first-child){margin-top:30px}.gac-detail .detail-section:last-child{padding-bottom:0}
