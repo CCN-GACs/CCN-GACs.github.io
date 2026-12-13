@@ -46,3 +46,6 @@ Object.assign(debates[6], {"gacId": "2024-1", "rows": [6, 6, 5], "team": [{"name
 
 // Keep chronological ordering, including the original GAC number within each year.
 debates.sort((a,b)=>b.year-a.year || (a.gacId&&b.gacId?a.gacId.localeCompare(b.gacId):0));
+
+// Stable public page IDs, following the original archive order for older GACs.
+{const counts={}; for(const d of debates){counts[d.year]=(counts[d.year]||0)+1; if(!d.gacId)d.gacId=`${d.year}-${counts[d.year]}`;}}
