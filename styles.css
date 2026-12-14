@@ -65,3 +65,13 @@
 .reference-card:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 
 .proposal-actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+
+/* Step 44: align bibliography with section edges and tighten spacing. */
+#papers.section{padding:32px 0;}
+#papers .section-head{margin-bottom:18px;}
+.reference-cards{gap:12px;}
+.academic-reference.reference-card{padding:0 0 0 1.5em;text-indent:-1.5em;margin:0;line-height:1.55;overflow-wrap:anywhere;}
+#papers .publication-list>p:last-child{margin:16px 0 0;}
+.gac-detail .detail-section:has(.reference-cards){padding:18px 0;}
+.gac-detail .detail-section:has(.reference-cards) h2{margin:0 0 10px;}
+@media(max-width:620px){#papers.section{padding:24px 0;}.academic-reference.reference-card{padding-left:1em;text-indent:-1em;}}
