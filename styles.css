@@ -54,3 +54,14 @@
 .academic-reference { padding-left: 1.5em; text-indent: -1.5em; margin: 0 0 1.15em; line-height: 1.65; }
 .academic-reference a { color: var(--blue, #164B80); }
 .academic-reference a:hover { text-decoration: underline; }
+
+/* Step 41: plain clickable academic references, matching footer tint. */
+#papers{background:#f8fbfe;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.reference-cards{display:grid;gap:16px}
+.reference-card{display:block;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:var(--ink);text-decoration:none;line-height:1.65}
+.reference-card .reference-title{color:var(--blue);font-weight:600}
+.reference-arrow{color:var(--blue);white-space:nowrap}
+.reference-card:hover .reference-title{text-decoration:underline}
+.reference-card:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+
+.proposal-actions { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
