@@ -75,3 +75,11 @@
 .gac-detail .detail-section:has(.reference-cards){padding:18px 0;}
 .gac-detail .detail-section:has(.reference-cards) h2{margin:0 0 10px;}
 @media(max-width:620px){#papers.section{padding:24px 0;}.academic-reference.reference-card{padding-left:1em;text-indent:-1em;}}
+
+/* Step 67: keep homepage hero buttons at desktop size, side by side at every viewport. */
+.hero .actions{flex-direction:row;flex-wrap:nowrap;align-items:stretch;gap:12px;max-width:100%;}
+.hero .actions .btn{flex:0 1 auto;min-width:0;width:auto;white-space:nowrap;justify-content:center;}
+@media(max-width:330px){
+  .hero .actions{gap:clamp(2px,calc(10vw - 21px),12px);}
+  .hero .actions .btn{font-size:clamp(8px,4.24vw,14px);padding:clamp(6px,3.64vw,12px) clamp(2px,calc(12vw - 21.6px),18px);}
+}
