@@ -1,4 +1,4 @@
-function publicationList(papers){return `<div class="reference-cards">${papers.map(p=>`<a class="academic-reference reference-card" href="${p.url}" target="_blank" rel="noopener noreferrer">${p.authors} (${p.year}). <span class="reference-title">${p.title}</span>${/[?!.]$/.test(p.title)?"":"."} <em>${p.journal}</em>${p.details?", "+p.details:""}. <span class="reference-arrow" aria-hidden="true">↗</span></a>`).join('')}</div>`;}
+function publicationList(papers){return `<div class="reference-cards">${papers.map(p=>`<a class="academic-reference reference-card" href="${p.url}" target="_blank" rel="noopener noreferrer">${p.authors} (${p.year}). <span class="reference-title">${p.title}</span>${/[?!.]$/.test(p.title)?"":"."} <em>${p.journal}</em>${p.details?", "+p.details:""}.</a>`).join('')}</div>`;}
 function gacBibliography(){return publicationList([introductoryPaper,...debates.flatMap(d=>d.papers||[]).sort((a,b)=>Number(b.year)-Number(a.year))]);}
 const main = document.querySelector('#main');
 const menu = document.querySelector('.menu-button');
